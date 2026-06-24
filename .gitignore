@@ -1,0 +1,43 @@
+# macOS
+.DS_Store
+.Spotlight-V1000
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs / Temp
+*.log
+*.tmp
+*.temp
+
+# Environment
+.env
+.env.local
+
+# Build / Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Codex / Agents
+.codex/
+.agents/
+
+# Git
+.gitkeep
+
+# Generic ignores
+*.bak
+*.orig
+dist/
+build/
